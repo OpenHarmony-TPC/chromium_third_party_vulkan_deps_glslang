@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "glslang",
+        "License": "BSD-3-Clause;BSD-2-Clause;MIT;Apache-2.0",
+        "License File": "LICENSE.txt;LICENSE.txt;LICENSE.txt;LICENSE.txt",
+        "Version Number": "7a47e2531cb334982b2a2dd8513dca0a3de4373d",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/KhronosGroup/glslang@7a47e2531cb334982b2a2dd8513dca0a3de4373d",
+        "Description": "第三方软件glslang，OpenGL着色语言参考编译器前端"
+    }
+]
